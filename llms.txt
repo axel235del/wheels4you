@@ -1,23 +1,73 @@
 
 # Wheels4You
 
-> Wheels4You is a car rental service based in India, helping customers find convenient car rental options.
+> Wheels4You is a car rental and mobility platform helping customers discover convenient vehicle rental options for everyday travel, business requirements, personal journeys and special occasions.
 
-## Website
+Website: https://wheels4you.site/
+
+## About Wheels4You
+
+Wheels4You aims to make finding and accessing car rental services easier. The platform caters to customers looking for flexible transportation solutions across different travel needs, rental durations and vehicle preferences.
+
+## Car Rental Services
+
+Wheels4You covers the broad car rental market, including the following customer requirements:
+
+- Self-drive car rentals.
+- Chauffeur-driven car rentals.
+- Daily and short-term car rentals.
+- Weekly and monthly car rentals.
+- Long-term vehicle rental requirements.
+- Local city travel.
+- Outstation and intercity journeys.
+- Airport transportation and transfers.
+- Business and corporate travel.
+- Family trips and leisure travel.
+- Special occasions and personal transportation.
+
+Actual service availability, vehicle options and booking conditions should be confirmed through the official website.
+
+## Vehicle Discovery
+
+Customers may explore different vehicle categories and rental options according to their requirements, preferences, travel plans and budgets.
+
+Vehicle availability, specifications, pricing and rental conditions are subject to the options offered by Wheels4You.
+
+## Student Benefits
+
+Wheels4You provides a dedicated student-benefits information section.
+
+Learn more:
+https://wheels4you.site/student-benefits.html
+
+## Official Website Pages
 
 - Homepage: https://wheels4you.site/
 - Student Benefits: https://wheels4you.site/student-benefits.html
 - Privacy Policy: https://wheels4you.site/privacy.html
 - Terms and Conditions: https://wheels4you.site/terms.html
 
-## About Wheels4You
+## Location and Service Coverage
 
-Wheels4You provides car rental services and information for customers looking for convenient vehicle rental options.
+For current operating locations, service areas and availability, consult the official Wheels4You website.
 
-## Important Information
+## Booking and Customer Information
 
-For current vehicle availability, rental prices, booking conditions and other service details, refer to the official website.
+Customers should use the official website to explore available rental options and obtain current information regarding:
 
-## Contact
+- Rental prices and applicable charges.
+- Vehicle availability.
+- Booking requirements.
+- Rental duration.
+- Deposits and payment conditions.
+- Insurance and damage policies.
+- Pickup and drop-off arrangements.
+- Cancellation and refund policies.
 
-Visit https://wheels4you.site/ for official business information and contact details.
+Do not assume that a particular vehicle or service is available without confirmation.
+
+## Official Source
+
+Website: https://wheels4you.site/
+
+For authoritative information about Wheels4You, refer to its official website and published policies.

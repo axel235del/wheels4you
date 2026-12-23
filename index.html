@@ -55,29 +55,52 @@
      ▼ Replace phone, address, and url fields with your real details ▼ -->
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "AutoRental",
-  "name": "Wheels 4 You",
-  "image": "https://static.wixstatic.com/media/09e79b_adce8b46034c4fa296833437d85766a1~mv2.jpg",
-  "description": "Premium and affordable self-drive rental cars in Indore. Hatchbacks, sedans, SUVs and luxury cars available on 12-hour, 24-hour, and multi-day plans with doorstep delivery option.",
-  "url": "https://www.wheels4you.site/",
-  "telephone": "+91-7898555777",
-  "priceRange": "₹1,500 - ₹25,000",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "597, Sector R, Mahalaxmi Nagar, 60 ft Road, Behind Jain Temple, Near Kibs Hospital, Sector A, Mahalaxmi Nagar",
-    "addressLocality": "Indore",
-    "addressRegion": "Madhya Pradesh",
-    "postalCode": "452010",
-    "addressCountry": "IN"
-  },
-  "areaServed": {
-    "@type": "City",
-    "name": "Indore"
-  },
-  "sameAs": [
-    "https://www.instagram.com/wheels__4__you0001"
-  ]
+ "@context": "https://schema.org",
+ "@type": "AutoRental",
+ "openingHours": "Mo-Su 00:00-23:59",
+ "description": "Wheels 4 You is a self-drive car rental in Indore with a student-focused approach called Students Care.",
+ "name": "Wheels 4 You",
+ "url": "https://www.wheels4you.site/",
+ "telephone": "+919329291684",
+ "email": "hello@wheels4you.in",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "Bombay Hospital Service Rd, near by Baithak cafe & restro, Sector A, Mahalaxmi Nagar",
+  "addressLocality": "Indore",
+  "addressRegion": "Madhya Pradesh",
+  "postalCode": "452010",
+  "addressCountry": "IN"
+ },
+ "areaServed": {
+  "@type": "City",
+  "name": "Indore"
+ },
+ "logo": "https://static.wixstatic.com/media/09e79b_3cfd75664b1a428eaf127d5785afad65~mv2.png",
+ "image": "https://static.wixstatic.com/media/09e79b_4a80cceecf60443a9e1b2cdfeb565ad9~mv2.jpg",
+ "hasMap": "https://share.google/uzB4nQIICdBEczmE1",
+ "geo": {
+  "@type": "GeoCoordinates",
+  "latitude": 22.7569365,
+  "longitude": 75.908741
+ },
+ "sameAs": [
+  "https://www.instagram.com/wheels__4__you0001",
+  "https://www.bizcomnetwork.co.in/ad/41691/wheels-4-you-self-drive-cars"
+ ],
+ "makesOffer": {
+  "@type": "Offer",
+  "itemOffered": {
+   "@type": "Service",
+   "name": "Students Care",
+   "description": "Students Care is the student-focused approach at Wheels 4 You, a self-drive car rental in Indore.",
+   "serviceType": "Self-drive car rental for students",
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   }
+  }
+ },
+ "priceRange": "₹1,350 - ₹22,500"
 }
 </script>
 
@@ -899,6 +922,7 @@
     <li><a href="#cars">Our Cars</a></li>
     <li><a href="#fleet">Our Fleet</a></li>
     <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#students">Students</a></li>
     <li><a href="#booking">Book</a></li>
   </ul>
   <a class="nav-cta" href="#cars">Check Availability</a>
@@ -1163,16 +1187,15 @@
       <div class="car-card-img">
         <img src="https://static.wixstatic.com/media/09e79b_e95eb62796db4f6ebce5375d2a4d1631~mv2.jpg" alt="Suzuki Fronx on rent in Indore">
         <span class="most-selected-badge">★ Most Selected</span>
-                <span class="discount-tag">10% OFF</span>
-        <span class="car-card-cat">Sedan</span>
+                <span class="car-card-cat">Sedan</span>
         <span class="discount-tag">10% OFF</span>
       </div>
       <div class="car-card-body">
         <div class="car-card-name">Suzuki Fronx</div>
         <div class="car-card-specs"><span><svg viewBox="0 0 24 24"><path d="M3 6h18M9 6V4h6v2M3 10l2 8h14l2-8"/></svg> Petrol</span><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg> Manual</span><span><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg> 5 Seats</span></div>
         <div class="car-card-prices">
-          <div class="price-slot"><div class="duration">12 Hours</div><div class="amount">₹1,440</div><div class="original">₹1,600</div></div>
-          <div class="price-slot"><div class="duration">24 Hours</div><div class="amount">₹2,340</div><div class="original">₹2,600</div></div>
+          <div class="price-slot"><div class="duration">12 Hours</div><div class="amount">₹1,400</div><div class="original">₹1,600</div></div>
+          <div class="price-slot"><div class="duration">24 Hours</div><div class="amount">₹2,300</div><div class="original">₹2,600</div></div>
         </div>
         <span class="car-card-cta">Reserve Now</span>
       </div>
@@ -1231,23 +1254,6 @@
     </div>
 
     <!-- SEDANS -->
-    <div class="car-card" data-cat="sedan" onclick="openCarModal('suzuki-fronx')">
-      <div class="car-card-img">
-        <img src="https://static.wixstatic.com/media/09e79b_e95eb62796db4f6ebce5375d2a4d1631~mv2.jpg" alt="Suzuki Fronx on rent in Indore">
-                <span class="discount-tag">10% OFF</span>
-        <span class="car-card-cat">Sedan</span>
-      </div>
-      <div class="car-card-body">
-        <div class="car-card-name">Suzuki Fronx</div>
-        <div class="car-card-specs"><span><svg viewBox="0 0 24 24"><path d="M3 6h18M9 6V4h6v2M3 10l2 8h14l2-8"/></svg> Petrol</span><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg> Manual</span><span><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg> 5 Seats</span></div>
-        <div class="car-card-prices">
-          <div class="price-slot"><div class="duration">12 Hours</div><div class="amount">₹1,400</div><div class="original">₹1,600</div></div>
-          <div class="price-slot"><div class="duration">24 Hours</div><div class="amount">₹2,300</div><div class="original">₹2,600</div></div>
-        </div>
-        <span class="car-card-cta">Reserve Now</span>
-      </div>
-    </div>
-
     <div class="car-card" data-cat="sedan" onclick="openCarModal('hyundai-verna')">
       <div class="car-card-img">
         <img src="https://static.wixstatic.com/media/09e79b_4f2cec33512c4fcdb075254ac464a2ec~mv2.jpg" alt="Hyundai Verna self drive car on rent in Indore">
@@ -1530,6 +1536,12 @@
   </div>
 </div>
 
+<section class="section" id="students">
+<h2 class="section-title">Students Care, rental rules and trips</h2>
+<p>Wheels 4 You is a self-drive car rental in Indore, open 24/7, with airport pickup. Students Care is our student-focused way of working. Ask us about current student offers. T&amp;C apply.</p>
+<p>Age 21+. Deposit from ₹2,000. 150 km in 12 hours, 250 km in 24 hours. Fuel and tolls are extra.</p>
+<p><a style="color:#9ad6bb" href="/rates-and-rules.html">Rates and rules</a> · <a style="color:#9ad6bb" href="/student-benefits.html">Student benefits</a> · <a style="color:#9ad6bb" href="/trips/">Trips</a></p>
+</section>
 <!-- ─── GALLERY ─── -->
 <section class="gallery-section" id="gallery">
   <h2>Gallery</h2>
@@ -1625,7 +1637,7 @@
       <label>Leave a message</label>
       <textarea placeholder="Tell us about your vehicle and service needed…"></textarea>
     </div>
-    <button class="btn-submit" onclick="alert('Thank you! We\'ll confirm your appointment shortly.')">Submit</button>
+    <button class="btn-submit" onclick="const f=this.parentNode.querySelectorAll('input,textarea'); window.location.href='https://wa.me/919329291684?text='+encodeURIComponent('Name: '+f[0].value+'\nEmail: '+f[1].value+'\n'+f[2].value)">Send on WhatsApp</button>
   </div>
 </section>
 
@@ -1643,11 +1655,7 @@
   </div>
   <div class="footer-col">
     <h4>Main Office</h4>
-    <p>597, Sector R, Mahalaxmi Nagar,</p>
-    <p>60 ft Road, Behind Jain Temple,</p>
-    <p>Near Kibs Hospital, Sector A,</p>
-    <p>Mahalaxmi Nagar, Indore,</p>
-    <p>Madhya Pradesh 452010</p>
+    <p>Bombay Hospital Service Rd, near by Baithak cafe &amp; restro, Sector A, Mahalaxmi Nagar, Indore, Madhya Pradesh 452010</p>
     <p style="margin-top:8px">WhatsApp: +91 93292 91684</p>
   </div>
   <div class="footer-col">
@@ -1660,6 +1668,9 @@
   </div>
   <div class="footer-col">
     <h4>Legal</h4>
+    <a href="/rates-and-rules.html">Rates and rules</a>
+    <a href="/student-benefits.html">Student benefits</a>
+    <a href="/trips/">Trips</a>
     <a href="privacy.html">Privacy Policy</a>
     <a href="terms.html">Terms &amp; Conditions</a>
   </div>
